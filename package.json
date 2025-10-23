@@ -1,0 +1,19 @@
+{
+  "name": "trading-dashboard",
+  "version": "1.0.0",
+  "description": "Trading dashboard with cryptocurrency charts similar to nof1.ai",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0",
+    "chartjs-adapter-date-fns": "^3.0.0",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {},
+  "keywords": ["trading", "cryptocurrency", "dashboard", "charts"],
+  "author": "Your Name",
+  "license": "MIT"
+}
